@@ -1,0 +1,84 @@
+{
+  "personajes": [
+    {
+      "id": "1",
+      "nombre": "Tony Stark",
+      "alias": "Iron Man",
+      "rol": "Líder/Tecnología",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/346-iron-man.jpg",
+      "descripcion": "Multimillonario, genio y filántropo con una armadura de alta tecnología."
+    },
+    {
+      "id": "2",
+      "nombre": "Steve Rogers",
+      "alias": "Captain America",
+      "rol": "Líder/Táctico",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/149-captain-america.jpg",
+      "descripcion": "Súper soldado de la Segunda Guerra Mundial y el primer Vengador."
+    },
+    {
+      "id": "3",
+      "nombre": "Thor Odinson",
+      "alias": "Thor",
+      "rol": "Fuerza Bruta/Dios",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/659-thor.jpg",
+      "descripcion": "Dios del Trueno asgardiano y portador del Mjolnir."
+    },
+    {
+      "id": "4",
+      "nombre": "Bruce Banner",
+      "alias": "Hulk",
+      "rol": "Fuerza Bruta/Científico",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/332-hulk.jpg",
+      "descripcion": "Científico expuesto a rayos gamma que se transforma en un gigante verde."
+    },
+    {
+      "id": "5",
+      "nombre": "Natasha Romanoff",
+      "alias": "Black Widow",
+      "rol": "Espía/Combate",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/107-black-widow.jpg",
+      "descripcion": "Ex-asesina y espía rusa altamente entrenada."
+    },
+    {
+      "id": "6",
+      "nombre": "Clint Barton",
+      "alias": "Hawkeye",
+      "rol": "Tirador",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/313-hawkeye.jpg",
+      "descripcion": "Arquero experto y agente de S.H.I.E.L.D."
+    },
+    {
+      "id": "7",
+      "nombre": "Wanda Maximoff",
+      "alias": "Scarlet Witch",
+      "rol": "Magia/Poder",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/579-scarlet-witch.jpg",
+      "descripcion": "Mutante con habilidades místicas de alteración de la realidad."
+    },
+    {
+      "id": "9",
+      "nombre": "Peter Parker",
+      "alias": "Spider-Man",
+      "rol": "Agilidad/Apoyo",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/620-spider-man.jpg",
+      "descripcion": "Joven estudiante de Queens con habilidades arácnidas."
+    },
+    {
+      "id": "10",
+      "nombre": "T'Challa",
+      "alias": "Black Panther",
+      "rol": "Rey/Combate",
+      "imagen": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/106-black-panther.jpg",
+      "descripcion": "Rey de Wakanda y protector guerrero con traje de Vibranium."
+    },
+    {
+      "nombre": "Sam Wilson",
+      "alias": "Falcon",
+      "rol": "Tecnología",
+      "imagen": "https://m.media-amazon.com/images/I/918waQ3ZPiL._AC_UF1000,1000_QL80_.jpg",
+      "descripcion": "Sam Wilson es un antiguo paracaidista de rescate de la Fuerza Aérea de los EE. UU. que se unió a los Vengadores utilizando el avanzado traje de vuelo EXO-7 Falcon. Destaca por su lealtad inquebrantable, su brillante mentalidad táctica en combate aéreo y el apoyo de su dron Redwing.",
+      "id": "xVHGIkH"
+    }
+  ]
+}

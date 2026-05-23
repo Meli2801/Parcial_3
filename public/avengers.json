@@ -1,0 +1,12 @@
+[
+  { "id": 1, "nombre": "Tony Stark", "alias": "Iron Man", "rol": "Líder/Tecnología", "imagen": "https://i.pinimg.com/originals/3b/b1/6c/3bb16c21e6466f2c79237581297ec59f.jpg", "descripcion": "Multimillonario, genio y filántropo con una armadura de alta tecnología." },
+  { "id": 2, "nombre": "Steve Rogers", "alias": "Captain America", "rol": "Líder/Táctico", "imagen": "https://i.pinimg.com/736x/87/40/ea/8740ea31ba24f60f64be73f1d86d6346.jpg", "descripcion": "Súper soldado de la Segunda Guerra Mundial y el primer Vengador." },
+  { "id": 3, "nombre": "Thor Odinson", "alias": "Thor", "rol": "Fuerza Bruta/Dios", "imagen": "https://i.pinimg.com/736x/80/77/82/807782bba7eb2cddf88427f711be8ba9.jpg", "descripcion": "Dios del Trueno asgardiano y portador del Mjolnir." },
+  { "id": 4, "nombre": "Bruce Banner", "alias": "Hulk", "rol": "Fuerza Bruta/Científico", "imagen": "https://i.pinimg.com/736x/b3/ee/b0/b3eeb0c1ec252062635951cd55727b14.jpg", "descripcion": "Científico expuesto a rayos gamma que se transforma en un gigante verde." },
+  { "id": 5, "nombre": "Natasha Romanoff", "alias": "Black Widow", "rol": "Espía/Combate", "imagen": "https://i.pinimg.com/736x/a2/1e/8a/a21e8ac0d08006c07577884d6b5e02eb.jpg", "descripcion": "Ex-asesina y espía rusa altamente entrenada." },
+  { "id": 6, "nombre": "Clint Barton", "alias": "Hawkeye", "rol": "Tirador", "imagen": "https://i.pinimg.com/736x/21/df/b1/21dfb1b869480b5c19cd2d7f8d68962f.jpg", "descripcion": "Arquero experto y agente de S.H.I.E.L.D." },
+  { "id": 7, "nombre": "Wanda Maximoff", "alias": "Scarlet Witch", "rol": "Magia/Poder", "imagen": "https://i.pinimg.com/736x/c5/42/ce/c542ce032a2ebdd23aef54256eb41a54.jpg", "descripcion": "Mutante con habilidades telequinéticas y alteración de la realidad." },
+  { "id": 8, "nombre": "Vision", "alias": "Vision", "rol": "Tecnología/Poder", "imagen": "https://i.pinimg.com/736x/20/82/53/20825310656a8ab86f2bfa329c21ee8c.jpg", "descripcion": "Androide creado por Ultron con la Gema de la Mente." },
+  { "id": 9, "nombre": "Peter Parker", "alias": "Spider-Man", "rol": "Agilidad/Apoyo", "imagen": "https://i.pinimg.com/736x/55/54/6a/55546af1ce4f5ff771a36412b1c8f1e6.jpg", "descripcion": "Joven estudiante con habilidades arácnidas y sentido arácnido." },
+  { "id": 10, "nombre": "T'Challa", "alias": "Black Panther", "rol": "Rey/Combate", "imagen": "https://i.pinimg.com/736x/cb/78/3e/cb783ebce25c880df965bbf1bf035e4e.jpg", "descripcion": "Rey de Wakanda y protector con traje de Vibranium." }
+]

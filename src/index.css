@@ -1,0 +1,105 @@
+body {
+  background: linear-gradient(135deg, #0a0a0a 0%, #2b0000 100%);
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+.marvel-card {
+  transition: all 0.4s ease;
+  border: 1px solid #333 !important;
+  border-radius: 15px !important;
+  overflow: hidden;
+}
+
+.marvel-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(220, 53, 69, 0.5) !important;
+  border-color: #dc3545 !important;
+}
+
+.img-container {
+  overflow: hidden;
+}
+
+.marvel-img {
+  transition: transform 0.5s ease;
+}
+
+.marvel-card:hover .marvel-img {
+  transform: scale(1.1);
+}
+
+.btn-animado {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 8px;
+}
+
+.btn-animado:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+.form-control, .form-select {
+  border-radius: 10px;
+}
+
+.marvel-header {
+  background: rgba(15, 15, 15, 0.85);
+  backdrop-filter: blur(12px); 
+  border-bottom: 2px solid #dc3545;
+  box-shadow: 0 4px 20px rgba(220, 53, 69, 0.25);
+  position: sticky; 
+  top: 0;
+  z-index: 1000;
+}
+
+.marvel-title {
+  color: #dc3545;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px rgba(220, 53, 69, 0.6);
+  transition: all 0.3s ease;
+}
+
+.marvel-title:hover {
+  color: #ff4d4d;
+  text-shadow: 0 0 25px rgba(220, 53, 69, 1);
+  transform: scale(1.02);
+}
+
+.btn-reclutar {
+  background: linear-gradient(45deg, #dc3545, #8b0000);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-reclutar:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(220, 53, 69, 0.6) !important;
+}
+
+.filter-panel {
+  background: rgba(30, 30, 30, 0.5);
+  border: 1px solid rgba(220, 53, 69, 0.2);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+}
+
+.filter-panel:hover {
+  border-color: rgba(220, 53, 69, 0.5);
+  box-shadow: 0 0 15px rgba(220, 53, 69, 0.15);
+}
+
+.custom-input {
+  background-color: #1a1a1a !important;
+  color: white !important;
+  border: 1px solid #444 !important;
+  transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 12px rgba(220, 53, 69, 0.4) !important;
+  transform: translateY(-2px);
+}
